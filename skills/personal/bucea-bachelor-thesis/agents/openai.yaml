@@ -1,0 +1,4 @@
+interface:
+  display_name: "北建大本科论文模板"
+  short_description: "按北京建筑大学本科毕业设计（论文）模板写作与格式校对"
+  default_prompt: "Use this skill to draft, format, or review a 北京建筑大学本科毕业设计（论文） according to the bundled template rules. Enforce the required structure, page layout, heading hierarchy, abstract/keywords, TOC, figures, tables, equations, references, appendix, acknowledgements, and binding order."

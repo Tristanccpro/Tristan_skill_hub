@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研学术汇报设计器"
+  short_description: "将科研材料组织为清晰、统一且证据驱动的学术汇报"
+  default_prompt: "使用 $research-presentation-designer 设计或优化科研汇报。"

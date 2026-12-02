@@ -1,0 +1,4 @@
+interface:
+  display_name: "LAB Worklog"
+  short_description: "Log 1_LAB work in Obsidian"
+  default_prompt: "更新日志：整理并追加本次 1_LAB 工作到 Obsidian 工作日志。"

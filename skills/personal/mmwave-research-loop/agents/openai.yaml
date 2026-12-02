@@ -1,0 +1,7 @@
+interface:
+  display_name: "mmWave Research Loop"
+  short_description: "Evidence-driven research loop with two-agent handshake"
+  brand_color: "#45D8CE"
+  default_prompt: "Use $mmwave-research-loop to query litkg evidence, plan reviewable candidates, run confirmed experiments, and sync progress across Codex and DeepSeek Harness."
+policy:
+  allow_implicit_invocation: true

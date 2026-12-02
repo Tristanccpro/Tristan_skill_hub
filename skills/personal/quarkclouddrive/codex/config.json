@@ -1,0 +1,18 @@
+{
+  "deviceId": "74d1ed05932238abde298723af0028e6",
+  "platform": "HONOR",
+  "currentUserId": "e1d16a51f9bd46d987d723d017bfe81f",
+  "agent_auth": {
+    "codex": {
+      "userId": "e1d16a51f9bd46d987d723d017bfe81f",
+      "login_time": 1787368031211
+    }
+  },
+  "e1d16a51f9bd46d987d723d017bfe81f": {
+    "accessToken": "~1IGn-dOQttr0YP5BX7qw-KrfmnuvIB9pJf3fGcCCzl98YBPf_ojmTG9xfoVHp_IMlIMkDeePlnja-5XtviEz4yDuvOE0zXvtHG4jhJZfTNl4OG_FtL4-e9bBq5Zh-QWv4CywcbKgaTAhlhAqJvNAMoT46PdJf4o4KNN0Ki9UjEOZnxc9xbcX_ud_6MY8wPv-mKwJTlWJ5SwAruZ02eyZ3n1AsHBmFSTQETRJRPHx4TUDohMTnJ4mU9kGBGsgRZD9y6S0y6aqCiZ_VhLh4fE3WBsSJ3oUOXkVVceSQzWkh8aSZX4niEOIhhhjfPjbmg_LzknFlPYEaY0y1ijCG3J7f_fLHAqJx4mBUQcZUp3_55za7mdz-PhY_zKD1F5Khyj_KLe60ERAktjw58iuXVvvDlz0eB58rCcxKiB7GTbt9O5VT1sydpOK9Y2I8AU7vZP3WBFn5ItSdJWhiA3pSgHzQmVJ-8kHp6Ls5MvLgL28IY6pZI3iCihOd",
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsIlR5cGUiOiJKd3QiLCJ0eXAiOiJKV1QifQ.eyJvcGVuSWQiOiJlMWQxNmE1MWY5YmQ0NmQ5ODdkNzIzZDAxN2JmZTgxZiIsImV4cCI6MTgwMjI4NDA4NywidG9rZW4iOiI0ZjBhMTgxNWNhNzI0OWJlOGE2ZjExMTk4MTc5MDljNiJ9.9GarkzhhDNCsXCF3cSRXCFJ7cMUuABQ8-Gq5lmnsiEc",
+    "clientToken": "",
+    "userId": "e1d16a51f9bd46d987d723d017bfe81f",
+    "update_time": 1787368031211
+  }
+}

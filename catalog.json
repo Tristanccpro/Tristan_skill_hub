@@ -1,0 +1,855 @@
+{
+  "snapshot_date": "2026-12-02",
+  "repository": "Tristanccpro/Tristan_skill_hub",
+  "counts": {
+    "exported": 65,
+    "indexed": 27,
+    "alias": 1
+  },
+  "deduplicated_same_name_sources": 15,
+  "skills": [
+    {
+      "name": "academic-plotting",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Generates publication-quality figures for ML papers from research context. Given a paper section or description, extracts system components and relationships to generate architecture diagrams via Gemini. Given experiment results or data, auto-selects chart type and generates data-driven figures via matplotlib/seaborn. Use when creating any figure for a conference paper.",
+      "status": "exported",
+      "path": "skills/personal/academic-plotting/SKILL.md",
+      "files": 4
+    },
+    {
+      "name": "arxiv-translator",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "将 arXiv 论文自动翻译为中文 PDF。触发后按本 skill 四步顺序直接执行，勿长篇规划。用户提供论文标题或 arXiv ID、说「翻译论文」「我想读中文版」等时立即使用。支持多篇论文处理。无需用户手动操作。",
+      "status": "exported",
+      "path": "skills/personal/arxiv-translator/SKILL.md",
+      "files": 6
+    },
+    {
+      "name": "autoresearch",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Orchestrates end-to-end autonomous AI research projects using a two-loop architecture. The inner loop runs rapid experiment iterations with clear optimization targets. The outer loop synthesizes results, identifies patterns, and steers research direction. Routes to domain-specific skills for execution, supports continuous agent operation via Claude Code /loop and OpenClaw heartbeat, and produces research presentations and papers. Use when starting a research project, running autonomous experiments, or managing a multi-hypothesis research effort.",
+      "status": "exported",
+      "path": "skills/personal/autoresearch/SKILL.md",
+      "files": 8
+    },
+    {
+      "name": "bucea-bachelor-thesis",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Use when drafting, formatting, or reviewing 北京建筑大学/BUCEA 本科毕业设计（论文） documents according to the provided Word template, including structure, page layout, headings, abstracts, TOC, figures, tables, equations, references, appendices, acknowledgements, and binding order. Trigger on requests mentioning 本科毕业设计（论文）模板（最终）, 北建大本科论文, BUCEA undergraduate thesis, or this thesis template.",
+      "status": "exported",
+      "path": "skills/personal/bucea-bachelor-thesis/SKILL.md",
+      "files": 3
+    },
+    {
+      "name": "canvas-design",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+      "status": "exported",
+      "path": "skills/personal/canvas-design/SKILL.md",
+      "files": 83
+    },
+    {
+      "name": "citation-verifier",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Use when checking manuscript citations, bibliography hygiene, DOI or PMID completeness, placeholder references, or BibTeX consistency before submission or revision.",
+      "status": "exported",
+      "path": "skills/personal/citation-verifier/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "conference-paper-writing",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Use when writing or revising ML or AI conference papers for venues such as NeurIPS, ICML, ICLR, ACL, AAAI, or COLM, especially when the workflow is conference-first rather than Nature-style journal-first.",
+      "status": "exported",
+      "path": "skills/personal/conference-paper-writing/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "doc-coauthoring",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+      "status": "exported",
+      "path": "skills/personal/doc-coauthoring/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "docx",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Word 文档制作与编辑。本机原件采用 Anthropic 专有许可，网页端可使用 ChatGPT 对应的文档工具。",
+      "status": "indexed",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/docx"
+    },
+    {
+      "name": "drawio",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Always use when user asks to create, generate, draw, or design a diagram, flowchart, architecture diagram, ER diagram, sequence diagram, class diagram, state diagram, network diagram, mindmap, gantt, mockup, wireframe, or UI sketch, or mentions draw.io, drawio, drawoi, .drawio files, or diagram export to PNG/SVG/PDF. Triggers on 画图、画个图、画一张、流程图、架构图、时序图、类图、状态图、ER 图、网络拓扑、思维导图、甘特图、示意图、原型图、框图、导出图片/PDF/SVG。draw.io Desktop CLI is installed on this machine, so Mermaid authoring, ELK layout and PNG/SVG/PDF export all work. DSH shows no diagrams inline and exposes no draw.io MCP tools: always write a real .drawio file (or an export) to disk and print its absolute path.",
+      "status": "exported",
+      "path": "skills/personal/drawio/SKILL.md",
+      "files": 2
+    },
+    {
+      "name": "frontend-design",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Design and implement context-fit frontend interfaces with deliberate art direction, accessible interaction, responsive behavior, complete states, and rendered verification. Use when creating or substantially reworking pages, components, product workspaces, dashboards, marketing sites, editorial surfaces, commerce flows, or justified immersive experiences.",
+      "status": "exported",
+      "path": "skills/personal/frontend-design/SKILL.md",
+      "files": 9
+    },
+    {
+      "name": "frontend-slides",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presentation, convert a PPT/PPTX to web, or create slides for a talk/pitch. Helps non-designers discover their aesthetic through visual exploration rather than abstract choices.",
+      "status": "exported",
+      "path": "skills/personal/frontend-slides/SKILL.md",
+      "files": 163
+    },
+    {
+      "name": "guizang-ppt-skill",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "生成横向翻页网页 PPT（单 HTML 文件），含 WebGL 背景、章节幕封、数据大字报、图片网格等模板。提供两种风格：① \"电子杂志 × 电子墨水\"（衬线 + 流体背景 + 暖色） ② \"瑞士国际主义\"（无衬线 + 网格点阵 + IKB/柠檬黄/柠檬绿/安全橙高亮）。当用户需要制作分享 / 演讲 / 发布会风格的网页 PPT，或提到\"杂志风 PPT\"、\"瑞士风 PPT\"、\"Swiss Style\"、\"horizontal swipe deck\"时使用。",
+      "status": "exported",
+      "path": "skills/personal/guizang-ppt-skill/SKILL.md",
+      "files": 35
+    },
+    {
+      "name": "humanizer",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and human-written. Based on Wikipedia's comprehensive \"Signs of AI writing\" guide. Detects and fixes patterns including: inflated symbolism, promotional language, superficial -ing analyses, vague attributions, em dash overuse, rule of three, AI vocabulary words, passive voice, negative parallelisms, and filler phrases.",
+      "status": "exported",
+      "path": "skills/personal/humanizer/SKILL.md",
+      "files": 4
+    },
+    {
+      "name": "humanizer-zh",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "去除文本中的 AI 生成痕迹。适用于编辑或审阅文本，使其听起来更自然、更像人类书写。 基于维基百科的\"AI 写作特征\"综合指南。检测并修复以下模式：夸大的象征意义、 宣传性语言、以 -ing 结尾的肤浅分析、模糊的归因、破折号过度使用、三段式法则、 AI 词汇、否定式排比、过多的连接性短语。",
+      "status": "exported",
+      "path": "skills/personal/humanizer-zh/SKILL.md",
+      "files": 4
+    },
+    {
+      "name": "humanizer-zh-academic",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "降低中文学术写作（论文、期刊文章、毕业论文等）AIGC检测率的专项 skill。 基于真实论文改写实验（AIGC率从 >50% 降至 11%）归纳的规律，并参考 Wikipedia「Signs of AI writing」项目的系统性模式分类。 检测并修复中文AI写作的典型模式，包括：理论依据式起笔、\"此案例印证了\" 套路结尾、整齐并列句、模板化问题陈述、被动分析套话、过度对称结构、 画蛇添足总结句、模糊归因、填充短语、通用积极结论，以及滥用AI高频词汇等。 Use when the user asks to: 降低AI率、人工润色、降低AIGC、humanize、 去AI味、学术写作润色、论文降重、AIGC检测、AI痕迹消除、降低论文AI率、 去除AI写作痕迹、学术文本人工化处理。",
+      "status": "exported",
+      "path": "skills/personal/humanizer-zh-academic/SKILL.md",
+      "files": 4
+    },
+    {
+      "name": "lab-worklog",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "当用户说‘更新日志’或要求记录本次 1_LAB 工作时，盘点当前任务并将真实的工作进展追加到 ${LAB_ROOT}/2_Obsidian_ccRepo/ccRepo/29.WorkLog/ 下按月份组织的 YY.MM.DD.md 日志。",
+      "status": "exported",
+      "path": "skills/personal/lab-worklog/SKILL.md",
+      "files": 2
+    },
+    {
+      "name": "ml-paper-writing",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Write publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM. Use when drafting papers from research repos, structuring arguments, verifying citations, or preparing camera-ready submissions. For systems venues (OSDI, NSDI, ASPLOS, SOSP), use systems-paper-writing instead.",
+      "status": "exported",
+      "path": "skills/personal/ml-paper-writing/SKILL.md",
+      "files": 47
+    },
+    {
+      "name": "mmwave-research-loop",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Run the local mmWave literature-to-experiment loop with evidence retrieval and two-agent handshake: query litkg claims, read history/worklogs, generate reviewable candidates, validate task contracts, execute confirmed experiments, write verified results back, and sync progress between Codex and DeepSeek Harness.",
+      "status": "exported",
+      "path": "skills/personal/mmwave-research-loop/SKILL.md",
+      "files": 3
+    },
+    {
+      "name": "paper-claim-audit",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Zero-context verification that every number, comparison, and scope claim in the paper matches raw result files. Uses a fresh cross-model reviewer with NO prior context to prevent confirmation bias. Use when user says \"审查论文数据\", \"check paper claims\", \"verify numbers\", \"论文数字核对\", or before submission to ensure paper-to-evidence fidelity.",
+      "status": "exported",
+      "path": "skills/personal/paper-claim-audit/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "paper-ingest",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "论文自动入库与首轮精读。当用户说「整理这篇论文」「入库」「吸收论文」「精读新论文」或提到 90_课程与临时收集 目录下有新下载的 PDF 时触发。扫描下载目录 → 提取元数据 → 归类 → 移动 PDF → 创建 Obsidian 笔记 → 首轮精读 → 分配优先级 → 联动实验模块。",
+      "status": "exported",
+      "path": "skills/personal/paper-ingest/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "paper-reviewer",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Use when acting as a journal or grant reviewer and writing formal reviewer-side evaluations focused on methodology, statistics, reporting standards, reproducibility, and constructive feedback.",
+      "status": "exported",
+      "path": "skills/personal/paper-reviewer/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "paper-write",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Draft LaTeX paper section by section from an outline. Use when user says \"写论文\", \"write paper\", \"draft LaTeX\", \"开始写\", or wants to generate LaTeX content from a paper plan.",
+      "status": "exported",
+      "path": "skills/personal/paper-write/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "positive-academic-framing",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Rewrite papers, abstracts, proposals and reports so every sentence states what the method does, why it is designed that way and which evidence supports it, instead of negative, limiting or self-weakening phrasing. Use when drafting or revising academic writing (Chinese or English) that must read positive, constructive and confident, including removing \"not only / fails to / cannot / only serves as / rather than\" framing, failure-analysis framing, and apologetic hedges, while keeping true technical boundaries and empirical status accurate.",
+      "status": "exported",
+      "path": "skills/personal/positive-academic-framing/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "positive-professional-zh",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "优化中文项目方案、合作文书、汇报和正式邮件的专业、积极、凝练表述；在起草或修订此类文本时识别过度否定、限制性和自我弱化句式，保留事实与必要约束。可用 $positive-professional-zh 显式调用。",
+      "status": "exported",
+      "path": "skills/personal/positive-professional-zh/SKILL.md",
+      "files": 3
+    },
+    {
+      "name": "pptx",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "PowerPoint 文档制作与编辑。本机原件采用 Anthropic 专有许可，网页端可使用 ChatGPT 对应的文档工具。",
+      "status": "indexed",
+      "source": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+    },
+    {
+      "name": "ppw-reviewer-simulation",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Simulate peer review of academic papers with structured feedback. Produces bilingual review report with scoring and actionable suggestions. Triggers on \"review\", \"peer review\", \"simulate reviewer\", \"审稿\", \"模拟评审\".",
+      "status": "exported",
+      "path": "skills/personal/ppw-reviewer-simulation/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "presenting-conference-talks",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Generates conference presentation slides (Beamer LaTeX PDF and editable PPTX) from a compiled paper with speaker notes and talk script. Use when preparing oral talks, spotlight presentations, or invited talks for ML and systems conferences.",
+      "status": "exported",
+      "path": "skills/personal/presenting-conference-talks/SKILL.md",
+      "files": 2
+    },
+    {
+      "name": "prompt-optimizer",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Turn any rough prompt, half-formed idea, or task description into a finished, ready-to-send prompt optimized for any LLM model inside a chat interface — NOT the API. Use this skill whenever the user wants to write, rewrite, optimize, improve, sharpen, or polish a prompt for chat. Trigger phrases include \"rewrite this prompt\", \"make this a better prompt\", \"optimize this prompt\", \"turn this into a prompt\", \"help me prompt this\", \"draft a prompt that...\", \"I want to ask...\", or whenever the user pastes a draft prompt and asks for improvements. Also trigger when the user describes a task they plan to send to an LLM model and clearly wants a reusable, well-structured prompt rather than a direct answer. The output is always a single, copy-pasteable prompt in a code block that the user sends as-is — never a template with placeholders.",
+      "status": "exported",
+      "path": "skills/personal/prompt-optimizer/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "quarkclouddrive",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "夸克网盘官方(Quark Drive)Skill，用于文件上传/下载（支持断点续传）、文件分享与转存、网盘文件搜索、相册整理、AI助手（文件总结与知识问答，支持万级文件）。当用户需要操作夸克网盘文件或进行身份验证时使用。",
+      "status": "exported",
+      "path": "skills/personal/quarkclouddrive/SKILL.md",
+      "files": 16
+    },
+    {
+      "name": "research-presentation-designer",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Design, create, or improve research and academic presentations, slide images, and visual storylines with evidence-driven content, strict layout separation, coherent light-academic styling, and presentation QA. Use for group meetings, paper reviews, proposals, defenses, conference talks, engineering updates, industry collaboration, and academic tutorials. When a PPTX is requested, also use the available presentation/PPTX skill for artifact mechanics.",
+      "status": "exported",
+      "path": "skills/personal/research-presentation-designer/SKILL.md",
+      "files": 18
+    },
+    {
+      "name": "scientific-writing",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Use when writing or revising scientific manuscripts, abstracts, figures, or references for journal submission and you need full-paragraph prose, scientific structure, citation-style guidance, or reporting-guideline support.",
+      "status": "exported",
+      "path": "skills/personal/scientific-writing/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "systems-paper-writing",
+      "group": "个人安装",
+      "origin": ".codex/skills",
+      "description": "Comprehensive guide for writing systems papers targeting OSDI, SOSP, ASPLOS, NSDI, and EuroSys. Provides paragraph-level structural blueprints, writing patterns, venue-specific checklists, reviewer guidelines, LaTeX templates, and conference deadlines. Use this skill for all systems conference paper writing.",
+      "status": "exported",
+      "path": "skills/personal/systems-paper-writing/SKILL.md",
+      "files": 16
+    },
+    {
+      "name": "frontend-slides:frontend-slides",
+      "group": "个人安装",
+      "origin": "frontend-slides 插件",
+      "description": "网页演示文稿的插件入口。",
+      "status": "alias",
+      "path": "skills/personal/frontend-slides/plugins/frontend-slides/skills/frontend-slides/SKILL.md"
+    },
+    {
+      "name": "create-statusline",
+      "group": "Codex 内置",
+      "origin": "Codex",
+      "description": "Build and enable a custom MCP statusline for the Codex CLI. Use when someone wants a provider that displays information in the terminal footer.",
+      "status": "indexed",
+      "source": "https://github.com/openai/skills"
+    },
+    {
+      "name": "imagegen",
+      "group": "Codex 内置",
+      "origin": "Codex",
+      "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas.",
+      "status": "exported",
+      "source": "https://github.com/openai/skills",
+      "path": "skills/system/imagegen/SKILL.md",
+      "files": 12
+    },
+    {
+      "name": "openai-docs",
+      "group": "Codex 内置",
+      "origin": "Codex",
+      "description": "API first-timers, Codex/Work Q&A. If the user already has an OpenAI API integration, skip this skill for API questions and use the developer docs. Read this skill before answering how Codex or ChatGPT Work behaves, where to find a feature, or how to configure or troubleshoot this app or coding agent. This includes conversation history, model and cache behavior, instruction precedence, permissions, and tool availability. Use for API onboarding only when the user is connecting to the OpenAI API for the first time. Skip action requests, such as scheduling an automation, and tasks fully answered by supplied text or data.",
+      "status": "exported",
+      "source": "https://github.com/openai/skills",
+      "path": "skills/system/openai-docs/SKILL.md",
+      "files": 17
+    },
+    {
+      "name": "review-agent",
+      "group": "Codex 内置",
+      "origin": "Codex",
+      "description": "Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review instructions.",
+      "status": "indexed",
+      "source": "https://github.com/openai/skills"
+    },
+    {
+      "name": "skill-creator",
+      "group": "Codex 内置",
+      "origin": "Codex",
+      "description": "Create or update a Codex skill with appropriately scoped instructions and any needed supporting resources.",
+      "status": "exported",
+      "source": "https://github.com/openai/skills",
+      "path": "skills/system/skill-creator/SKILL.md",
+      "files": 9
+    },
+    {
+      "name": "skill-installer",
+      "group": "Codex 内置",
+      "origin": "Codex",
+      "description": "Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
+      "status": "exported",
+      "source": "https://github.com/openai/skills",
+      "path": "skills/system/skill-installer/SKILL.md",
+      "files": 8
+    },
+    {
+      "name": "claude-mem:agent-cost-report",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus report.json, line-items.csv, evidence.json.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/agent-cost-report/SKILL.md",
+      "files": 52
+    },
+    {
+      "name": "claude-mem:babysit",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Watch a pull request or review cycle until it is ready to merge. Use when asked to babysit, monitor, or keep checking PR comments, reviews, and CI until all actionable issues are resolved.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/babysit/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:backup-setup",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Set up, check, or restore local claude-mem database snapshots. Use when the user says \"set up backups\", \"back up my memories\", \"backup status\", or \"restore my database\".",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/backup-setup/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:build",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Fully automate a coding task with make-plan, do, and babysit.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/build/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:build-and-release",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Fully automate building and releasing a coding task.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/build-and-release/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:ccs-align",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Run the CCS Align seat's hourly breathing cycle — prove the local claude-mem worker is healthy, pull needle observations through search → timeline → get_observations, land them in a seat-owned middle cache via atomic grab → append → filter exclude-marks → replace, manage exclude marks, and walk house → project → seat rules to detect conflicts (SHADOW_HOUSE, DENY_ALLOW, DRIFT, CLOCK_HEADER) with an append-only rules-report.md. Use when asked to run CCS Align, breathe the alignment seat, refresh the middle cache, exclude or restore an observation, walk rules, check rules conflicts, or check the Worker Watch board.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/ccs-align/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:childhood",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Babysit a shipped release after merge, publication, or deployment. Verify published packages, production behavior, installed plugins, and late CI or user reports until the observation window is clean; use babysit for PR readiness before release.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/childhood/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:cloud-sync",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Set up or check claude-mem cloud sync with cmem.ai Pro. Use when the user says \"set up cloud sync\", \"sync my memories\", \"cmem pro\", \"cloud backup\", \"sync status\", or wants their memory database backed up or synced to their cmem.ai account.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/cloud-sync/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:design-is",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Audit a design against Dieter Rams' ten \"Good design is...\" principles, then hand off a /make-plan prompt for one of three outcomes — new design, refine design, or redesign. Use when the user says \"audit this design\", \"design review\", \"check this UI against Rams\", \"is this UI good\", \"critique this design\", \"design audit\", or asks for a critique that should lead to a plan.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/design-is/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:do",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially one created by make-plan.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/do/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:handoff",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Generate a HANDOFF.md that captures goal, current state, files touched, failed attempts, and next steps — so a fresh Claude session can continue exactly where this one left off. Use when sessions are getting long, Claude keeps retrying the same broken solution, or the user wants to step away and resume later.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/handoff/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:how-it-works",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Explain how claude-mem captures observations, when memory injection kicks in, and where data lives. Use when the user asks \"how does claude-mem work?\" or \"what is this thing doing?\".",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/how-it-works/SKILL.md",
+      "files": 2
+    },
+    {
+      "name": "claude-mem:knowledge-agent",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Build and query AI-powered knowledge bases from claude-mem observations. Use when users want to create focused \"brains\" from their observation history, ask questions about past work patterns, or compile expertise on specific topics.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/knowledge-agent/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:learn-codebase",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to \"learn the codebase\", \"read the codebase\", \"prime\", or \"get up to speed\".",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/learn-codebase/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:make-plan",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Create a detailed, phased implementation plan with documentation discovery. Use when asked to plan a feature, task, or multi-step implementation — especially before executing with do.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/make-plan/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:mem-search",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Smart search (default). Search claude-mem's persistent cross-session memory database in three steps — search, timeline, then selected get_observations. Use when user asks \"did we already solve this?\", \"how did we do X last time?\", or needs work from previous sessions.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/mem-search/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:mode-creator",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Interactively create, install, activate, and verify custom claude-mem modes, including domain-specific observation types, concept tags, optional Telegram alerts, bot setup, worker restart, and startup-context verification. Use this whenever someone asks to customize what claude-mem remembers, create or change a mode, track domain-specific notes, add observation types or tags, or send Telegram notifications for particular memories—even if they do not use the word \"mode.\"",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/mode-creator/SKILL.md",
+      "files": 6
+    },
+    {
+      "name": "claude-mem:oh-my-issues",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and bundle architectural-fix PRs that close clusters atomically. Use when an issue tracker has accumulated dozens of reports that share underlying defects, when asked to triage / consolidate / cluster / dedupe issues, when asked to build a plan series or roadmap from open issues, or when routing a new incoming bug into an existing plan.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/oh-my-issues/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:owner-goals",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Map what the owner wants from the prompts they typed themselves (prompts an agent wrote are left out), then sort it into focus areas, asks and rules, each with dated quotes, and save them to My Work (areas as My Focus suggestions, rules as My Rules suggestions). Use when asked for \"owner goals\", \"my goals\", \"what do I want\", \"what am I asking for\", \"map my prompts\", or to refresh Goals in My Work.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/owner-goals/SKILL.md",
+      "files": 3
+    },
+    {
+      "name": "claude-mem:pathfinder",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when asked to \"find the ideal path,\" unify duplicated systems, or audit architecture before a refactor. Emits a proposed unified flowchart plus per-system /make-plan prompts.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/pathfinder/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:release",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Fully automate a release with version-bump and childhood.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/release/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:request-progress",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub focuses, and write the build story, so My Work shows progress meters, shipping velocity and learned working preferences. Use when asked to \"group requests\", \"group by overall request\", \"review request progress\", \"refresh progress\", \"build story\", \"shipping velocity\", or \"how do I like to work with agents\".",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/request-progress/SKILL.md",
+      "files": 2
+    },
+    {
+      "name": "claude-mem:screenpipe",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or something seen in another app through Screenpipe.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/screenpipe/SKILL.md",
+      "files": 2
+    },
+    {
+      "name": "claude-mem:smart-explore",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a codebase efficiently.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/smart-explore/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:standup",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/standup/SKILL.md",
+      "files": 3
+    },
+    {
+      "name": "claude-mem:timeline-report",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project history analysis, development journey, or full project report.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/timeline-report/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:version-bump",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Maintainer release workflow for the thedotmack/claude-mem repository only. Handles version increments across package.json, marketplace.json, plugin.json manifests, build verification, git tagging, GitHub releases, and changelog generation. npm publishing is done by the tag-triggered GitHub Actions workflow through npm trusted publishing. Does not apply to any other repository or npm package.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/version-bump/SKILL.md",
+      "files": 2
+    },
+    {
+      "name": "claude-mem:weekly-digests",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week — each receiving the prior week's carry-forward block — to produce one chapter per ISO week of data. Use when asked for \"weekly digests\", \"week-by-week story\", \"serial timeline\", or \"narrative chapters\" of a project's history.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/weekly-digests/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:what-the",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "What the? Use when the user wants a plain-English breakdown of something technical — the who, what, where, why, and when.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/what-the/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "claude-mem:wowerpoint",
+      "group": "claude-mem",
+      "origin": "claude-mem-local 17.1.1",
+      "description": "Turn one document into a kawaii NotebookLM slide deck. Use for \"wowerpoint this\", \"make a deck about <file>\", \"turn this report into slides\", or any request to render a single document as shareable narrative slides.",
+      "status": "exported",
+      "source": "https://github.com/thedotmack/claude-mem/tree/v17.1.1",
+      "path": "skills/claude-mem/wowerpoint/SKILL.md",
+      "files": 1
+    },
+    {
+      "name": "documents:documents",
+      "group": "托管插件",
+      "origin": "documents 26.1123.11515",
+      "description": "Create, edit, redline, and comment on `.docx`, Word, and Google Docs-targeted document artifacts inside the container, with a strict render-and-verify workflow. Use `render_docx.py` to generate page PNGs (and optional PDF) for visual QA, then iterate until layout is flawless before delivering the final document.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "pdf:pdf",
+      "group": "托管插件",
+      "origin": "pdf 26.1123.11515",
+      "description": "Read, create, inspect, render, and verify PDF files where visual layout matters, including fillable AcroForms. Use Poppler rendering plus Python tools such as reportlab, pdfplumber, and pypdf for generation and extraction.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "presentations:Presentations",
+      "group": "托管插件",
+      "origin": "presentations 26.1123.11515",
+      "description": "Read, create or edit presentations. Default to Spaces; follow the routing rules for PowerPoint/PPT/PPTX, Google Slides, templates and existing decks.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "spreadsheets:excel-live-control",
+      "group": "托管插件",
+      "origin": "spreadsheets 26.1123.11515",
+      "description": "Control an open or active Microsoft Excel workbook through the ChatGPT add-in or connected session. Use when the user tags the Microsoft Excel app in Codex or follows up on an established live Excel task. Do not use for standalone spreadsheet files or Google Sheets.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "spreadsheets:Spreadsheets",
+      "group": "托管插件",
+      "origin": "spreadsheets 26.1123.11515",
+      "description": "Use skill when user requests to create, modify, analyze, visualize, or work with spreadsheet files (`.xlsx`, `.xls`, `.csv`, `.tsv`) or Google Sheets with formulas, formatting, charts, tables, and recalculation. Do not use for live controlling Microsoft Excel app or a live Excel session.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "template-creator:template-creator",
+      "group": "托管插件",
+      "origin": "template-creator 26.1123.11515",
+      "description": "Create or update a reusable personal Codex artifact-template skill. Use when the user invokes $template-creator or asks in natural language to create a reusable template from a reference document, presentation, spreadsheet, Google Docs, Slides, or Sheets link, ImageGen or Product Design image, email, Slack message, or Site project, or explicitly asks to edit or update a passed artifact-template skill. Do not use for one-off creation from an existing template.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "cloud-environment:cloud-desktop",
+      "group": "托管插件",
+      "origin": "cloud-environment 0.2.6",
+      "description": "Open an app in shared Chrome, test a user flow, inspect a Linux window, capture the screen, or hand control to the user. Diagnose missing Cloud desktop tools and Browser Use errors.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "cloud-environment:cloud-environment-runtime",
+      "group": "托管插件",
+      "origin": "cloud-environment 0.2.6",
+      "description": "Use when a task needs guidance on denied GitHub pushes, workspace files, tools, setup, SSH, network access, or service previews on a managed Codex Cloud computer.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "visualize:visualize",
+      "group": "托管插件",
+      "origin": "visualize 1.0.109",
+      "description": "Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes', or 'help me understand'; compare or inspect; create simulations, maps, charts, graphs, and mockups. Use standard tools for static scientific figures.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "sites:sites",
+      "group": "托管插件",
+      "origin": "sites 1.1.7",
+      "description": "Use Sites when the user wants a website built for them (including a landing page, portfolio, dashboard, portal, tracker, hub, game, event registration, or tool), requests changes to a website already built with Sites, wants to publish a website with Sites, or wants to manage Sites hosting.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "sites:sites-remix",
+      "group": "托管插件",
+      "origin": "sites 1.1.7",
+      "description": "Remix a Site built with the Sites plugin into a new Site. Use when the user has identified the source Site and asks to remix it.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "work-pets:create-pet",
+      "group": "托管插件",
+      "origin": "work-pets 0.1.6",
+      "description": "Create, repair, validate, preview, upload, or activate an animated v2 pet in ChatGPT Work mode from a character idea, brand cue, or reference image. Use for new ChatGPT Pets, custom mascots, non-pixel styles, and unattached sprite sheets requiring nine animation states plus sixteen look directions. Preserve Library artifacts and Pets MCP lifecycle behavior. Exclude real pets, standalone images, and other-app pets; clarify before invoking.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "work-pets:pets",
+      "group": "托管插件",
+      "origin": "work-pets 0.1.6",
+      "description": "List, inspect, select, download, or delete animated pets in ChatGPT Work mode. Use for an explicit pet in ChatGPT or established ChatGPT Pets context. Exclude real-world and other-app pets; clarify before invoking.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "work-pets:update-pet",
+      "group": "托管插件",
+      "origin": "work-pets 0.1.6",
+      "description": "Inspect, validate, preview, repair, or update a custom pet in ChatGPT Work mode, including its name, description, or sprite sheet. Use for a pet in ChatGPT or established ChatGPT Pets context. Exclude real-world and other-app pets; clarify before invoking.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "plugin-management:plugin-management",
+      "group": "托管插件",
+      "origin": "plugin-management 0.1.0",
+      "description": "Discover and suggest relevant plugins, inspect app permissions and dependencies, and manage plugin connections or removal. Use when the user asks about plugins or when a task would materially benefit from an external app, account, service, or data source that available tools cannot access.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "pages:maintain-space",
+      "group": "托管插件",
+      "origin": "pages 0.1.26",
+      "description": "Reconcile new evidence into existing ChatGPT Pages or a Space when the user requests upkeep. For a direct text correction, use write-page. Do not use for ordinary chat drafts, writing, or advice, or treat a selected Page as a request to save. Schedule future upkeep only when requested.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "pages:manage-schedules",
+      "group": "托管插件",
+      "origin": "pages 0.1.26",
+      "description": "Review a ChatGPT Space page and its schedules, recommend useful recurring work, and create, update, or remove scheduled automations.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "pages:organize-space",
+      "group": "托管插件",
+      "origin": "pages 0.1.26",
+      "description": "Organize existing ChatGPT Pages and Space structure when the user requests changes to that structure. Do not use for ordinary chat drafts or advice; a selected Page alone does not authorize reorganization. A narrow text edit does not need this workflow.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "pages:write-page",
+      "group": "托管插件",
+      "origin": "pages 0.1.26",
+      "description": "Create or edit requested Page/Space content, or use for prose you have already decided to save as a standalone Markdown file, only if the user did not explicitly request a Markdown file. Honor established formats, destinations, and repository documentation. A selected Page alone does not authorize a write.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "plugin-creator:create-plugin",
+      "group": "托管插件",
+      "origin": "plugin-creator 0.1.28",
+      "description": "Create local or cloud plugins. Use when the user asks to build an app, tool, integration, or plugin within ChatGPT or Codex, not a standalone skill. Covers custom MCP apps, skills bundled in plugins, tools that connect agents to websites and services, and extensions for custom app views, file handling, and referencing app data in chat.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "plugin-creator:prepare-plugin-submission",
+      "group": "托管插件",
+      "origin": "plugin-creator 0.1.28",
+      "description": "Guide a user through preparing an existing plugin for public submission, including review and publication metadata, listing, examples, demo, and reviewer access. Use when the user wants to get ready to submit, create a submission-ready ZIP, submit, or publicly release a plugin.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "plugin-creator:update-plugin",
+      "group": "托管插件",
+      "origin": "plugin-creator 0.1.28",
+      "description": "Inspect, edit, or extend custom plugins the user owns or has permission to edit. Use when the user asks to change a plugin's instructions, skills, tools, app UI, Extensions, metadata, assets, or configuration, delete packaged files, or inspect a previous version.",
+      "status": "indexed",
+      "source": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+      "name": "drawio:drawio",
+      "group": "托管插件",
+      "origin": "drawio 1.1.0",
+      "description": "Always use when user asks to create, generate, draw, or design a diagram, flowchart, architecture diagram, ER diagram, sequence diagram, class diagram, network diagram, mockup, wireframe, or UI sketch, or mentions draw.io, drawio, drawoi, .drawio files, or diagram export to PNG/SVG/PDF.",
+      "status": "indexed",
+      "source": "https://www.drawio.com/"
+    }
+  ]
+}

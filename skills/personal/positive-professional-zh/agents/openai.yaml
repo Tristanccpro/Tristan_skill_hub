@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文积极专业表述优化"
+  short_description: "优化正式中文文书的积极、专业、凝练表达"
+  default_prompt: "Use $positive-professional-zh to revise this Chinese project document while preserving facts and necessary constraints."
